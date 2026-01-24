@@ -5,11 +5,12 @@ Play the campaign and multiplayer modes of Command & Conquer games and mods. Joi
 ## Featured Projects
 
 - [CnCNet Client](https://github.com/CnCNet/xna-cncnet-client) - XNA / MonoGame based client for playing classic Command & Conquer games both online and offline with a CnCNet game spawner.
-- [Tiberian Sun Package](https://github.com/CnCNet/cncnet-ts-client-package) - The official CnCNet Tiberian Sun package
+- [Client Mod Base](https://github.com/CnCNet/client-mod-base) - CnCNet XNA client configuration example for usage with modifications based on Yuri's Revenge.
+- [Tiberian Sun Package](https://github.com/CnCNet/cncnet-ts-client-package) - The official CnCNet Tiberian Sun package.
 - [Tiberian Sun Patches](https://github.com/CnCNet/ts-patches) - Command and Conquer: Tiberian Sun patches for CnCNet online gameplay.
-- [YRpp Spawner](https://github.com/CnCNet/yrpp-spawner) - CnCNet patches for Command and Conquer: Yuri's Revenge in the form of a DLL using Syringe
+- [YRpp Spawner](https://github.com/CnCNet/yrpp-spawner) - CnCNet patches for Command and Conquer: Yuri's Revenge in the form of a DLL using Syringe.
 - [CnCNet Yuri's Revenge Package](https://github.com/CnCNet/cncnet-yr-client-package) - The official CnCNet Yuri's Revenge package for online.
-- [CnCNet Ladder API](https://github.com/CnCNet/cncnet-ladder-api) - CnCNet Ladder API & UI for Command & Conquer
+- [CnCNet Ladder API](https://github.com/CnCNet/cncnet-ladder-api) - CnCNet Ladder API & UI for Command & Conquer.
 - [C&C World-Altering Editor (WAE)](https://github.com/CnCNet/WorldAlteringEditor) - Map editor for C&C: Red Alert 2, C&C: Tiberian Sun and Dawn of the Tiberium Age.
 
 Explore all our repositories [here](https://github.com/CnCNet).
