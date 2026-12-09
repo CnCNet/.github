@@ -13,7 +13,7 @@ Play the campaign and multiplayer modes of Command & Conquer games and mods. Joi
 - [CnCNet Ladder API](https://github.com/CnCNet/cncnet-ladder-api) - CnCNet Ladder API & UI for Command & Conquer.
 - [C&C World-Altering Editor (WAE)](https://github.com/CnCNet/WorldAlteringEditor) - Map editor for C&C: Red Alert 2, C&C: Tiberian Sun and Dawn of the Tiberium Age.
 
-Explore all our repositories [here](https://github.com/CnCNet).
+Explore all our repositories [here](https://github.com/CnCNet/repositories).
 
 
 ## About CnCNet
